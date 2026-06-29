@@ -1,4 +1,4 @@
-# 
+# Automatique Ollama extensions. Avec déploiement de modèles et analyse de documents — optimisé pour des performances et une efficacité maximales.
 
 
 
